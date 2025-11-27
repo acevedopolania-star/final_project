@@ -1,0 +1,146 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: rgb(14, 14, 14);
+}
+
+.main-container {
+    width: 1014px;
+    margin: 0 auto;
+    background-color: #212121;
+    border-top: 1px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+
+/* NAVBAR */
+.navigation-wrapper {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+/* Left side */
+.left-nav-column {
+    display: flex;
+    align-items: center;
+}
+
+.banner-image {
+    display: flex;
+    justify-content: center;
+    margin-right: 38px;
+    margin-left: 16px;
+}
+
+.banner-image img {
+    width: 140px;
+}
+
+.nav-links-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.explore-link {
+    text-decoration: none;
+    color: #f7d78b;
+    font-weight: bold;
+    margin-bottom: 0px;
+    font-size: 0.8em;
+    padding: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 12px;
+    margin-left: 2px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #fcfdfe;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.spark-btn{
+    color: #fcfdfe;
+    opacity: 0.8;
+    background-color: black;
+    border:none;
+    font-size: 15px;
+
+}
+
+.spark-btn i {
+    color: #fcfdfe;
+    opacity: 0.8;
+    font-size: 11px;
+    margin-left: 7px;
+
+}
+
+/* Right side */
+.right-nav-column {
+    display: flex;
+    margin-right: -13px;
+    gap: 8px;
+}
+
+
+.search-icon i {
+    font-size: 18px;
+    color: #7b7e8b;
+    padding: 9px;
+    transform: scale(1.5);
+    margin-top: 6px;
+    margin-left: 4px;
+    margin-right: -3px;
+}
+
+.create-btn, .log-in-btn,.sign-up-btn {
+    background-color: #35383f;
+    color: #fcfdfe;
+    padding: 15px 21px;
+    border: none;
+    border-radius: 2px;
+    font-weight: bold;
+    font-size: 0.9em;
+    cursor: pointer;
+
+}
+
+.create-btn i {
+    color: #57c97e;
+}
+
+.create-btn {
+    margin-left: 0px;
+    margin-right: 0px;
+
+    
+}
+.log-in-btn {
+    margin-right: -2px;
+    margin-left: 6px;
+    padding: 0px 17px;
+
+}
+
+.sign-up-btn {
+    margin-left: 0px; 
+    margin-right: 23px;
+   padding: 0px 19px;
+}
+
+

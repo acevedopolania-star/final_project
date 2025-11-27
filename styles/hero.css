@@ -1,0 +1,105 @@
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    height: 415px;
+    background-image: radial-gradient(ellipse at 30% top,  rgba(10, 11, 12, 0) 35%, rgba(10, 11, 12, 0.5) 60%), 
+    linear-gradient(90deg, #353840 50%,#22242a 60%,#0a0b0c 100%)
+}
+
+.hero-left {
+    flex-basis: 60%;
+    padding: 42px;
+}
+
+.hero-left h1 {
+
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1.85em ;
+    font-weight: 100;
+    font-style: normal;
+    line-height: 1.1;
+    margin-top: 4px;
+    color: #dddddf;
+}
+
+.hero-left h1 strong {
+    font-weight: 650;
+    color: white;
+}
+
+
+
+.hero-left p {
+    font-family: "Roboto", sans-serif;
+    font-size: 1.43em;
+    line-height: 1.55;
+    color: #a0a0a0;
+    margin-bottom: -5px;
+    margin-top: -1px;
+    margin-left: 2px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+.sign-up-main-btn, .learn-more-btn {
+    border: none;
+    padding: 14px 18px;
+    font-size: 24px;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sign-up-main-btn {
+    background-color: #4bce79;
+    color: #0a0a0c;
+    margin-left: 2px;
+}
+
+.learn-more-btn {
+    background-color: #111111;
+    color: white;
+    font-size: 1.55em;
+    margin-left: -1px;
+}
+
+.hero-right {
+    display: flex;
+    flex-basis: 50%;
+    justify-content: right;
+    align-items: flex-end;
+}
+
+.right-portion-image {
+    position: relative;
+    box-shadow: inset 0px -26px 79px -8px rgba(0, 0, 0, 0.58);
+
+}
+
+.right-portion-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-title {
+    position: absolute;
+    top: 6px;    
+    left: 41px;   
+    z-index: 10;
+}
+
+.image-title h1 {
+    color: azure;
+    font-size: 0.9rem;
+    margin: -30px;
+}
+
+.azul {
+    color: #60ccf5;
+}
